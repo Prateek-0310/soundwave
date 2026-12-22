@@ -1,0 +1,14 @@
+node_modules/
+.vscode/
+.env
+.env.*
+!.env.example
+backend/node_modules/
+backend/.env
+frontend/mobile/.dart_tool/
+frontend/mobile/.flutter-plugins-dependencies
+frontend/mobile/.packages
+frontend/mobile/build/
+frontend/mobile/ios/Flutter/Generated.xcconfig
+frontend/mobile/ios/Flutter/flutter_export_environment.sh
+frontend/mobile/android/local.properties
